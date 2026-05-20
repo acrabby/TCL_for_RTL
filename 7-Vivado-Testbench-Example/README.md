@@ -61,21 +61,6 @@ The testbench initializes reset and monitors FIFO `empty` and `full` flags autom
 ```
 Vivado% source run_sim_fifo.tcl
 
-INFO: Compiling RTL and Testbench...
-
-Vivado Simulator 2023.2 — xvlog
-INFO: [XSIM 43-2032] Parsing SystemVerilog file "../src/dual_port_fifo.sv" into library work
-INFO: [XSIM 43-2032] Parsing SystemVerilog file "../src/dual_port_fifo.sv" done
-
-INFO: [XSIM 43-2032] Parsing SystemVerilog file "../tb/tb_dual_port_fifo.sv" into library work
-INFO: [XSIM 43-2032] Parsing SystemVerilog file "../tb/tb_dual_port_fifo.sv" done
-
-INFO: Elaborating design...
-
-Vivado Simulator 2023.2 — xelab
-Copyright 1986-2023 Xilinx Inc. All Rights Reserved.
-Running: xelab tb_dual_port_fifo -s sim_tb_dual_port_fifo
-Multi-threading is on. Using 4 slave threads.
 INFO: [XSIM 43-4] Starting static elaboration
 INFO: [XSIM 43-4] Completed static elaboration
 INFO: [XSIM 43-2] Starting simulation data flow analysis
